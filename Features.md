@@ -1,5 +1,5 @@
-- Submit de search
+- Search submit
 - List submit topics
-- Create profil Animals owner/Sitter
+- Create profil Animals Owner (job offer)/Sitter (job proposal)
 - List of views
-- 
+- Geo localisation (job's places)
