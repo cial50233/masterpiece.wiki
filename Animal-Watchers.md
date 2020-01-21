@@ -1,3 +1,3 @@
-I plan a vacancy for this summer and this year we got a dog as present récently but how can i find a gardener for it ?
+I plan a vacancy for this summer and recently we got a dog as present but how can we find someone to take car to it ?
 
-Animal Watchers gives solutions for all animals owners that needs to take care of them then they can't 
+Animal Watchers gives solutions for all animals owners that needs to take care of them then they can't by themseves.
