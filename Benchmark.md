@@ -37,6 +37,8 @@ Est limité à 3 types d'animaux maximum
 
 carte non interactives des sitters
 
+Pas la possibilité de noter la prestation du sitter
+
 
 ## https://www.trustedhousesitters.com:
 
