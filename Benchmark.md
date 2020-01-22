@@ -54,6 +54,7 @@ dates de disponibilité de du sitter
 
 Inconvenients:
 
+Pas d'avis sur le sitter mais possibilité de mettre un commentaire sur son profil
 
 # Conclusion
 ***
