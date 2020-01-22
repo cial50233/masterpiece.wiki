@@ -60,9 +60,11 @@ Filtres dans la recherche des sitters
 
 dates de disponibilité de du sitter
 
+possibilité de mettre un commentaire sur son profil
+
 Inconvenients:
 
-Pas d'avis sur le sitter mais possibilité de mettre un commentaire sur son profil
+
 
 # Conclusion
 ***
