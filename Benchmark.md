@@ -23,10 +23,14 @@ Ce site ne se limite qu'aux chiens et aux chats
 
 ## https://www.amimalin.com:
 
+
 Fonctionalités spéciques:
 
+Fréquence des visites et promenades sélectionnable
 
 Inconvenients:
+
+Est limité à 3 types d'animaux maximum
 
 
 
