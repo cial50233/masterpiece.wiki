@@ -17,6 +17,8 @@ Choix du gabarit de l'animal
 
 Carte interactive des sitters
 
+Filtres dans la recherche des sitters
+
 Inconvenients:
 
 Ce site ne se limite qu'aux chiens et aux chats
