@@ -5,7 +5,7 @@
 
 Fonctionalités spéciques:
 
-5 types de gardes:
+Jusqu'à 5 types de gardes:
 
 * Hébergement
 * Garde à domicile
@@ -14,6 +14,8 @@ Fonctionalités spéciques:
 * Promenade
 
 Choix du gabarit de l'animal
+
+Carte interactive des sitters
 
 Inconvenients:
 
