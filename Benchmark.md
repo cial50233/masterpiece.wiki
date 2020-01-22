@@ -40,7 +40,7 @@ Possibilité de mettre un avis sur le sitter
 
 Inconvenients:
 
-Est limité à 3 types d'animaux maximum
+Est limité à 3 types d'animaux maximum par service et par sitter
 
 carte non interactives des sitters
 
