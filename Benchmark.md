@@ -19,6 +19,8 @@ Carte interactive des sitters
 
 Filtres dans la recherche des sitters
 
+Avis sur le sitter
+
 Inconvenients:
 
 Ce site ne se limite qu'aux chiens et aux chats
