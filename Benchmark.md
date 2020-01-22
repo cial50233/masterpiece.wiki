@@ -28,23 +28,27 @@ Fonctionalités spéciques:
 
 Fréquence des visites et promenades sélectionnable
 
+
 Inconvenients:
 
 Est limité à 3 types d'animaux maximum
 
+carte non interactives des sitters
 
 
 ## https://www.trustedhousesitters.com:
 
-Fonctionalités spéciques:
-
-
 Inconvenients:
+
+Nécessite une inscription au préalable pour consulter le site
 
 ## http://www.dogvacances.fr:
 
 Fonctionalités spéciques:
 
+Filtres dans la recherche des sitters
+
+dates de disponibilité de du sitter
 
 Inconvenients:
 
