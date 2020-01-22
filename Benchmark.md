@@ -19,7 +19,11 @@ Carte interactive des sitters
 
 Filtres dans la recherche des sitters
 
-Avis sur le sitter
+Possibilité de mettre un avis sur le sitter
+
+Temps de réponse affiché du sitter
+
+Ajout aux favoris
 
 Inconvenients:
 
@@ -32,6 +36,7 @@ Fonctionalités spéciques:
 
 Fréquence des visites et promenades sélectionnable
 
+Possibilité de mettre un avis sur le sitter
 
 Inconvenients:
 
@@ -39,7 +44,6 @@ Est limité à 3 types d'animaux maximum
 
 carte non interactives des sitters
 
-Pas la possibilité de noter la prestation du sitter
 
 
 ## https://www.trustedhousesitters.com:
