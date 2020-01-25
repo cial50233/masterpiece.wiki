@@ -2,4 +2,4 @@
 - List submit topics
 - Create profil Animals Owner (job offer)/Sitter (job proposal)
 - List of views
-- Geo localisation (job's places)
+- Geo localisation (Animals' places)
