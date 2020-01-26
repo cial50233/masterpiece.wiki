@@ -46,13 +46,13 @@ carte non interactives des sitters
 
 
 
-## [Trustedhousesitters](www.trustedhousesitters.com)
+## [Trustedhousesitters](https://www.trustedhousesitters.com)
 
 Inconvenients:
 
 Nécessite une inscription au préalable pour consulter le site
 
-## [Dogvacances](www.dogvacances.fr)
+## [Dogvacances](http://www.dogvacances.fr)
 
 Fonctionalités spéciques:
 
