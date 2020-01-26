@@ -1,7 +1,7 @@
 # Comparatif 
 ***
 
-## [Rover.com](https://www.rover.com)
+## [Rover](https://www.rover.com)
 
 Fonctionalités spéciques:
 
@@ -29,7 +29,7 @@ Inconvenients:
 
 Ce site ne se limite qu'aux chiens et aux chats
 
-## https://www.amimalin.com:
+## [Amimalin](https://www.amimalin.com)
 
 
 Fonctionalités spéciques:
@@ -46,13 +46,13 @@ carte non interactives des sitters
 
 
 
-## https://www.trustedhousesitters.com:
+## [Trustedhousesitters](www.trustedhousesitters.com)
 
 Inconvenients:
 
 Nécessite une inscription au préalable pour consulter le site
 
-## http://www.dogvacances.fr:
+## [Dogvacances](www.dogvacances.fr)
 
 Fonctionalités spéciques:
 
