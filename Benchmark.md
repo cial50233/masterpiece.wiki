@@ -3,7 +3,7 @@
 
 ## [Rover](https://www.rover.com)
 
-Fonctionalités spéciques:
+**Fonctionalités spéciques:**
 
 Jusqu'à 5 types de gardes:
 
@@ -25,20 +25,20 @@ Temps de réponse affiché du sitter
 
 Ajout aux favoris
 
-Inconvenients:
+**Inconvenients:**
 
 Ce site ne se limite qu'aux chiens et aux chats
 
 ## [Amimalin](https://www.amimalin.com)
 
 
-Fonctionalités spéciques:
+**Fonctionalités spéciques:**
 
 Fréquence des visites et promenades sélectionnable
 
 Possibilité de mettre un avis sur le sitter
 
-Inconvenients:
+**Inconvenients:**
 
 Est limité à 3 types d'animaux maximum par service et par sitter
 
@@ -48,13 +48,13 @@ carte non interactives des sitters
 
 ## [Trustedhousesitters](https://www.trustedhousesitters.com)
 
-Inconvenients:
+**Inconvenients:**
 
 Nécessite une inscription au préalable pour consulter le site
 
 ## [Dogvacances](http://www.dogvacances.fr)
 
-Fonctionalités spéciques:
+**Fonctionalités spéciques:**
 
 Filtres dans la recherche des sitters
 
@@ -62,7 +62,7 @@ dates de disponibilité de du sitter
 
 possibilité de mettre un commentaire sur son profil
 
-Inconvenients:
+**Inconvenients:**
 
 
 
