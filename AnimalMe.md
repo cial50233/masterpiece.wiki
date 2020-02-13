@@ -1,4 +1,4 @@
-Recently we got a dog as present and I planed a vacancy for this summer without it, all my relations are in vacancy at this summer time, so how can we find someone to take care of it when we will at vacancy ? It's difficult to find someone who is capable to manage animals and which is not so far away from home.
+Recently we got a dog as present and we plans a vacancy for this summer without it, all my relations are in vacancy at this summer time, so how can we find someone to take care of our little compagnon when we will at vacancy ? It's difficult to find someone who is capable to manage animals and which is not so far away from home.
 
 AnimalMe gives solutions for all animals owners that needs to take care of their compagnion then they can't do it by themselves.
 
