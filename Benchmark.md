@@ -66,5 +66,3 @@ possibilité de mettre un commentaire sur son profil
 
 
 
-# Conclusion
-***
