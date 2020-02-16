@@ -64,5 +64,5 @@ possibilité de mettre un commentaire sur son profil
 
 **Inconvenients:**
 
-
+N'est pas très responsive
 
