@@ -1,10 +1,10 @@
 ### FRONT
 
-Angular pour son utilisation qui est en hausse, des fonctionnalités natives complètes
+Angular pour son utilisation qui est en hausse, des fonctionnalités natives complètes.
 
 
 ### BACK
-L'application utilisera JAVA pour sa maturité, sa documentation et ses possibilités pour le web
+L'application utilisera JAVA pour sa maturité, sa portabilité, sa rapidité, une approche orientée objet et sa documentation.
 
 
 ### BASE DE DONNEES
