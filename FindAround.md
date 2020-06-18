@@ -4,6 +4,6 @@ FindAround gives solutions for all animals owners that needs to take care of the
 
 It shows all animals keepers near you and gives you a differents types of keeping : at the owner's home, the keeper's home, walk or just visit/feeding).
 
-Anybody who is capable to take care of their favorites animals (many sort) can signed in as an animals keeper, at their own place or at the animal's owner place and have opportunities for all animals keepers to be connected to all animals owners around them.
+Anybody who is capable to take care of their favorites animals (many sort) can signed in as an animals keeper, at their own place or at the owner's place and have opportunities for all animals keepers to be connected to all animals owners around them.
 
 
