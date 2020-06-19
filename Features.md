@@ -1,5 +1,5 @@
-- Search submit
-- List submit topics
+- Search by dates
 - Create profil Animals Owner (job offer)/Sitter (job proposal)
 - List of views
 - Geo localisation (Animals' places)
+- Pics upload
