@@ -8,4 +8,4 @@ L'application utilisera JAVA pour sa maturité, sa portabilité, sa rapidité, u
 
 
 ### BASE DE DONNEES
-La base de données sera PostgreSQL, pour sa robustesse, sa fiabilité et ses fonctionnalités riches tout en étant open source.
+La base de données sera MySQL, pour sa maturité, open-source, syntaxe simple et sa grande documentation.
